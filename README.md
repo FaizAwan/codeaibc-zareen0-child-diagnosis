@@ -1,2 +1,5 @@
-# codeaibc-zareen0-child-diagnosis
-child diagnosis by Zareen
+# child diagnosis
+
+Built by **Zareen** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/zareen0/child-diagnosis/
